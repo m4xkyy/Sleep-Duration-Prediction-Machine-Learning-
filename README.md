@@ -23,3 +23,4 @@ Irregular sleep impacts daily productivity and long-term health. This project pr
 * **Setup & Execution:**
   ```bash
   pip install pandas numpy scikit-learn xgboost matplotlib seaborn
+<img width="2780" height="1178" alt="sleep_graph" src="https://github.com/user-attachments/assets/c5108e28-73d7-4163-b1eb-af76ca554ffc" />
